@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subhashree · AI / Backend Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
+
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#hero">
+    <div class="avatar">
+      <img src="{{ url_for('static', filename='images/cat_final.JPG') }}" alt="logo" />
+    </div>
+    Subhashree
+    <span style="color:var(--accent3);font-size:.7rem;">✦</span>
+  </a>
+  <div class="nav-links">
+    <a href="#hero">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#blog">Blog</a>
+    <a href="/resume" class="btn-resume">Resume</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>AI / Backend<br>Engineer</h1>
+      <h2>building intelligent systems</h2>
+      <p>
+        Hi! I'm <strong>Subhashree</strong>, an AI and backend engineer
+        who loves building intelligent systems.<br>
+        I specialize in <strong>backend development</strong>, AI chatbots,
+        and creating seamless user experiences.
+      </p>
+      <div class="hero-btns">
+        <a class="btn btn-outline" href="#projects">View Projects</a>
+        <a class="btn btn-fill" href="/contact">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-illustration">
+      <div class="hero-glow"></div>
+      <div class="hero-char" id="heroCharWrap">
+        <img class="src-img" id="heroImg" src="{{ url_for('static', filename='images/girl.JPG') }}" alt="Hero" crossorigin="anonymous" />
+        <canvas class="img-canvas" id="heroCanvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ── CAREER + PROJECTS ── -->
+  <div class="section-head reveal" id="career">
+    <h2><span class="star">✦</span> Career Journey <span class="star">✦</span></h2>
+    <p>Here are some of the projects I've recently worked on.</p>
+  </div>
+
+  <div class="two-col" id="projects">
+    <div class="timeline">
+
+      <div class="tl-item reveal">
+        <div class="tl-left">
+          <div class="tl-bubble"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3>AI Engineer</h3>
+          <div class="company">HCLTech</div>
+          <div class="tl-tags">
+            <span class="tag"><i class="devicon-docker-plain colored"></i> Docker</span>
+            <span class="tag"><i class="devicon-python-plain colored"></i> RAG</span>
+            <span class="tag">🔗 LangChain</span>
+            <span class="tag"><i class="devicon-python-plain colored"></i> NLP</span>
+            <span class="tag"><i class="devicon-python-plain colored"></i> OCR</span>
+            <span class="tag"><i class="devicon-pytorch-original colored"></i> PyTorch</span>
+            <span class="tag"><i class="devicon-python-plain colored"></i> LoRA</span>
+        </div>
+          <p>Developed and maintained scalable backend systems, integrated OpenAI APIs for intelligent features, and architected robust, cloud-native solutions.</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-left">
+          <div class="tl-bubble"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3>Software engineering</h3>
+          <div class="company">HCLTech</div>
+          <div class="tl-tags">
+            <span class="tag"><i class="devicon-python-plain colored"></i> Python</span>
+            <span class="tag"><i class="devicon-django-plain colored"></i> Django</span>
+            <span class="tag"><i class="devicon-flask-original"></i> Flask</span>
+            <span class="tag"><i class="devicon-pandas-original colored"></i> Pandas</span>
+            <span class="tag"><i class="devicon-react-original colored"></i> React</span>
+            <span class="tag"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+          </div>
+          <p>Built intelligent chatbots using GPT-3, developed custom NLP models, and created AI-driven applications.</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-left">
+          <div class="tl-bubble"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3>Sustainability Analyst</h3>
+          <div class="company">HCLTech</div>
+          <div class="tl-tags">
+            <span class="tag"><i class="devicon-illustrator-plain colored"></i> SolidWorks</span>
+            <span class="tag"><i class="devicon-illustrator-plain colored"></i> Creo</span>
+            <span class="tag"><i class="devicon-cplusplus-plain colored"></i> Machine Design</span>
+            <span class="tag"><i class="devicon-windows8-original colored"></i> VBA</span>
+          </div>
+          <p>Designed and built full-stack applications, managed cloud-based databases, and optimized backend performance.</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-left">
+          <div class="tl-bubble"></div>
+        </div>
+        <div class="tl-content">
+          <h3>R&D Intern</h3>
+          <div class="company">HCLTech</div>
+          <div class="tl-tags">
+            <span class="tag"><i class="devicon-windows8-original colored"></i> ISO</span>
+            <span class="tag"><i class="devicon-git-plain colored"></i> NPD</span>
+            <span class="tag"><i class="devicon-microsoftsqlserver-plain colored"></i> Power BI</span>
+            <span class="tag"><i class="devicon-illustrator-plain colored"></i> SolidWorks</span>
+            </div>
+          <p>Conducted research on sustainable engineering practices and contributed to the development of innovative solutions.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="right-col">
+
+      <div class="reveal">
+        <div class="section-label">Recent Projects <span>✦</span></div>
+
+        <div class="project-card">
+          <div class="proj-top">
+            <div class="proj-info">
+              <h4>AI Resume Chatbot</h4>
+              <div class="pub">Published on Apr 09 · 2024</div>
+            </div>
+            <div class="proj-icon">🤖</div>
+          </div>
+          <div class="proj-desc">Real-time chatbot that answers questions about my resume using advanced AI-powered options.</div>
+          <div class="proj-footer">
+            <button class="btn-read" onclick="window.location='/projects/ai-resume-chatbot'">Read more</button>
+            <div class="proj-tech">
+              <span title="Python">🐍</span>
+              <span title="OpenAI">🧠</span>
+              <span title="FastAPI">⚡</span>
+              <span title="Docker">🐳</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="proj-top">
+            <div class="proj-info">
+              <h4>Real-Time Analytics Dashboard</h4>
+              <div class="pub">Published on Apr 09 · 2024</div>
+            </div>
+            <div class="proj-icon">📊</div>
+          </div>
+          <div class="proj-desc">Built responsive real-time analytics, insightful charts, and event-driven backend architecture.</div>
+          <div class="proj-footer">
+            <button class="btn-read" onclick="window.location='/projects/analytics-dashboard'">Read more</button>
+            <div class="proj-tech">
+              <span title="React">⚛</span>
+              <span title="Redis">🔴</span>
+              <span title="WebSockets">🔌</span>
+              <span title="AWS">☁</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" id="blog-preview">
+        <div class="section-label">Latest Blog Posts <span>✦</span></div>
+        <p class="blog-sub" style="text-align:left;margin-bottom:14px;font-size:0.85rem;color:var(--muted);">
+          Read my thoughts and insights on AI and backend development.
+        </p>
+        <div class="blog-card">
+          <div class="blog-icon">🤖</div>
+          <div class="blog-content">
+            <h4>Building an AI Resume Chatbot</h4>
+            <div class="blog-date">Apr 15 · 2024</div>
+            <p>Challenges navigating token limits, latency optimizations, and cache performance in production.</p>
+            <div class="blog-footer">
+              <button class="btn-read" onclick="window.location='/blog/ai-resume-chatbot'">Read more</button>
+              <div class="proj-tech">
+                <span>⚙</span><span>📦</span><span>🔁</span><span>✅</span><span>🧪</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+<!-- CHAT FLOAT -->
+<div class="chat-float" onclick="window.location='/chat'">
+  <div class="chat-dot-wrap">
+    <div class="chat-dot"></div>
+    <div class="chat-dot"></div>
+    <div class="chat-dot"></div>
+  </div>
+  Ask me about my resume
+</div>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
